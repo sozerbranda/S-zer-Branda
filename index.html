@@ -180,6 +180,13 @@
       padding: 48px 20px;
     }
 
+    .section-divider {
+      border: none;
+      border-top: 1px solid #cbd5e1;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
     .section-header {
       text-align: center;
       margin-bottom: 34px;
@@ -251,16 +258,29 @@
       height: 270px;
       background-color: #e2e8f0;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
       overflow: hidden;
       position: relative;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 14px;
+      text-align: center;
     }
 
     .photo-box img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+    }
+
+    .photo-placeholder-sub {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 4px;
     }
 
     .card-body {
@@ -327,6 +347,12 @@
       color: var(--red);
     }
 
+    .price-ask {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
     .btn-wa-small {
       background-color: var(--red);
       color: var(--white);
@@ -340,6 +366,26 @@
 
     .btn-wa-small:hover {
       background-color: var(--red-dark);
+    }
+
+    /* Miflonlu Araba Brandası Yatay Kart */
+    .featured-wide-card {
+      background: var(--white);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(12, 29, 54, 0.1);
+      border-top: 5px solid var(--navy);
+      display: grid;
+      grid-template-columns: minmax(300px, 420px) 1fr;
+    }
+
+    .featured-wide-card:hover {
+      border-top-color: var(--red);
+    }
+
+    .featured-wide-card .photo-box {
+      height: 100%;
+      min-height: 250px;
     }
 
     /* İletişim ve Geri Bildirim Bölümü */
@@ -443,6 +489,9 @@
       .models-grid {
         grid-template-columns: 1fr;
       }
+      .featured-wide-card {
+        grid-template-columns: 1fr;
+      }
       .photo-box {
         height: 240px;
       }
@@ -468,8 +517,9 @@
       </div>
       <nav>
         <a href="#modeller">Motor Modelleri</a>
-        <a href="#iletisim">İletişim & WhatsApp</a>
-        <a href="#geribildirim">Geri Bildirim</a>
+        <a href="#miflonlu-araba">Miflonlu Araba</a>
+        <a href="#alt-branda">Araç Altı Branda</a>
+        <a href="#iletisim">İletişim</a>
       </nav>
     </div>
   </header>
@@ -493,7 +543,7 @@
     </div>
   </section>
 
-  <!-- Motor Modelleri ve Fiyat Kartları (3 Büyük Kutu Yan Yana) -->
+  <!-- Motor Modelleri ve Fiyat Kartları (3 Büyük Kutu Yan Yana - Mevcut Düzen Korundu) -->
   <section id="modeller" class="section">
     <div class="section-header">
       <h2>Elektrikli Motor Branda Modelleri</h2>
@@ -584,63 +634,84 @@
     </div>
   </section>
 
-  <!-- İletişim ve E-Postaya Yönlendiren Geri Bildirim Bölümü -->
-  <section id="iletisim" class="contact-section">
-    <div class="contact-grid">
+  <hr class="section-divider">
 
-      <div class="contact-info">
-        <h2>İletişim Bilgileri</h2>
+  <!-- Miflonlu Araba Brandası Bölümü -->
+  <section id="miflonlu-araba" class="section">
+    <div class="section-header">
+      <h2>Miflonlu Araba Brandası</h2>
+      <p>Kaportayı çizmeyen iç miflon kaplamalı, dış etkenlere dayanıklı otomobil koruma brandası.</p>
+    </div>
+
+    <div class="featured-wide-card">
+      <div class="photo-box">
+        <span>Miflonlu Araba Brandası Fotoğrafı</span>
+        <span class="photo-placeholder-sub">Fotoğraf yüklendiğinde dosya adını buraya işleyeceğiz</span>
+      </div>
+      <div class="card-body">
+        <span class="model-tag">Otomobil Koruma</span>
+        <h3>Miflonlu Araba Brandası</h3>
         <p>
-          Motor modelinize uygun branda önizlemesi, kargo gönderimi veya kurulum detayları hakkında 
-          bilgi almak için doğrudan WhatsApp veya e-posta üzerinden ulaşabilirsiniz.
+          İç yüzeyi yumuşak miflonlu yapısı sayesinde araç boyasına zarar vermez; güneş, yağmur, kar, 
+          toz ve kuş pisliklerine karşı dış korumayı üstlenir.
         </p>
-
-        <div class="contact-item">
-          <strong>WHATSAPP SİPARİŞ & BİLGİ HATTI</strong>
-          <a href="https://wa.me/905431034143" target="_blank">0543 103 41 43 (+90 543 103 41 43)</a>
-        </div>
-
-        <div class="contact-item">
-          <strong>E-POSTA ADRESİMİZ</strong>
-          <a href="mailto:info@sozerbranda.com.tr">info@sozerbranda.com.tr</a>
+        <div class="kit-note">Paket İçeriği: Miflonlu Araba Brandası + Saklama Kılıfı</div>
+        <div class="price-row">
+          <span class="price-ask">Araç Ölçüsüne Göre Fiyat</span>
+          <a class="btn-wa-small" href="https://wa.me/905431034143?text=Merhaba%2C%20Miflonlu%20Araba%20Brandas%C4%B1%20fiyat%C4%B1%20ve%20%C3%B6l%C3%A7%C3%BCleri%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank">WhatsApp'tan Sor</a>
         </div>
       </div>
-
-      <div id="geribildirim" class="feedback-box">
-        <h2>Geri Bildirim ve Model Talebi</h2>
-        <form onsubmit="sendMail(event)">
-          <label for="senderName">Adınız Soyadınız</label>
-          <input type="text" id="senderName" placeholder="Örn: Mehmet Yıldız" required>
-
-          <label for="motorModel">Motor Marka / Modeliniz</label>
-          <input type="text" id="motorModel" placeholder="Örn: Volta / Kral 3 Teker" required>
-
-          <label for="messageText">Mesajınız / Geri Bildiriminiz</label>
-          <textarea id="messageText" rows="3" placeholder="Sorunuzu veya talebinizi yazınız..." required></textarea>
-
-          <button type="submit">E-Posta ile Gönder</button>
-        </form>
-      </div>
-
     </div>
   </section>
 
-  <footer>
-    &copy; 2026 Sözer Branda — Emir Efe Sözer. Tüm hakları saklıdır.
-  </footer>
+  <hr class="section-divider">
 
-  <script>
-    function sendMail(e) {
-      e.preventDefault();
-      var name = document.getElementById('senderName').value;
-      var model = document.getElementById('motorModel').value;
-      var msg = document.getElementById('messageText').value;
-      var email = "info@sozerbranda.com.tr";
-      var subject = encodeURIComponent("Sözer Branda İletişim / Model Talebi: " + model);
-      var body = encodeURIComponent("Ad Soyad: " + name + "\nMotor Modeli: " + model + "\n\nMesaj:\n" + msg);
-      window.location.href = "mailto:" + email + "?subject=" + subject + "&body=" + body;
-    }
-  </script>
+  <!-- Araç Altı Branda Bölümü (Araba, 2 Teker ve 3 Teker) -->
+  <section id="alt-branda" class="section">
+    <div class="section-header">
+      <h2>Araç Altı Branda</h2>
+      <p>Otomobil, 2 tekerli motosiklet ve 3 tekerli elektrikli motor ölçülerine göre alt koruma brandaları.</p>
+    </div>
 
-</body>
-</html>
+    <div class="models-grid">
+
+      <!-- ALT BRANDA 1: ARABA -->
+      <div class="model-card">
+        <div>
+          <div class="photo-box">
+            <span>Araba Altı Branda Fotoğrafı</span>
+            <span class="photo-placeholder-sub">Fotoğraf yüklendiğinde eklenecek</span>
+          </div>
+          <div class="card-body">
+            <span class="model-tag">Araba</span>
+            <h3>Araba Altı Branda</h3>
+            <p>Otomobil park alanlarında zemin nemi, toz ve kirine karşı alt koruma sağlayan branda.</p>
+            <div class="kit-note">Paket İçeriği: Araba Altı Branda</div>
+          </div>
+        </div>
+        <div class="card-body" style="padding-top: 0;">
+          <div class="price-row">
+            <span class="price-ask">Ölçüye Göre Fiyat</span>
+            <a class="btn-wa-small" href="https://wa.me/905431034143?text=Merhaba%2C%20Araba%20Alt%C4%B1%20Branda%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank">WhatsApp'tan Sor</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ALT BRANDA 2: 2 TEKERLİ MOTOR -->
+      <div class="model-card">
+        <div>
+          <div class="photo-box">
+            <span>2 Tekerli Motor Altı Branda Fotoğrafı</span>
+            <span class="photo-placeholder-sub">Fotoğraf yüklendiğinde eklenecek</span>
+          </div>
+          <div class="card-body">
+            <span class="model-tag">2 Tekerli Motor</span>
+            <h3>2 Tekerli Motor Altı Branda</h3>
+            <p>İki tekerlekli motosiklet ve scooter ölçülerine uygun, pratik serilen zemin koruma brandası.</p>
+            <div class="kit-note">Paket İçeriği: 2 Teker Altı Branda</div>
+          </div>
+        </div>
+        <div class="card-body" style="padding-top: 0;">
+          <div class="price-row">
+            <span class="price-ask">Ölçüye Göre Fiyat</span>
+            <a class="btn-wa-small" href="
