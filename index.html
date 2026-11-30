@@ -44,7 +44,7 @@
     }
 
     .nav-container {
-      max-width: 1100px;
+      max-width: 1200px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
@@ -108,7 +108,7 @@
     .hero {
       background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
       color: var(--white);
-      padding: 56px 20px;
+      padding: 52px 20px;
       text-align: center;
     }
 
@@ -125,20 +125,20 @@
       border-radius: 20px;
       font-size: 0.85rem;
       font-weight: 700;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       text-transform: uppercase;
     }
 
     .hero h1 {
       font-size: 2.1rem;
       line-height: 1.25;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
     .hero p {
       font-size: 1.05rem;
       color: #dce4f0;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
 
     .hero-features {
@@ -146,7 +146,7 @@
       justify-content: center;
       flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 28px;
+      margin-bottom: 26px;
     }
 
     .feature-pill {
@@ -175,7 +175,7 @@
 
     /* Modeller Bölümü */
     .section {
-      max-width: 1100px;
+      max-width: 1240px;
       margin: 0 auto;
       padding: 48px 20px;
     }
@@ -186,7 +186,7 @@
     }
 
     .section-header h2 {
-      font-size: 1.8rem;
+      font-size: 1.85rem;
       color: var(--navy);
       margin-bottom: 8px;
     }
@@ -195,18 +195,19 @@
       color: var(--muted);
     }
 
+    /* 3 Büyük Kutu Yan Yana */
     .models-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 22px;
+      grid-template-columns: repeat(3, minmax(300px, 1fr));
+      gap: 26px;
     }
 
     .model-card {
       background: var(--white);
-      border-radius: 12px;
+      border-radius: 14px;
       overflow: hidden;
-      box-shadow: 0 4px 14px rgba(12, 29, 54, 0.08);
-      border-top: 4px solid var(--navy);
+      box-shadow: 0 6px 18px rgba(12, 29, 54, 0.1);
+      border-top: 5px solid var(--navy);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -216,20 +217,13 @@
       border-top-color: var(--red);
     }
 
-    /* Fotoğraf koyma alanı */
     .photo-box {
       width: 100%;
-      height: 210px;
+      height: 270px;
       background-color: #e2e8f0;
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
-      color: var(--navy);
-      font-weight: 600;
-      font-size: 0.9rem;
-      text-align: center;
-      position: relative;
       overflow: hidden;
     }
 
@@ -240,35 +234,35 @@
     }
 
     .card-body {
-      padding: 18px;
+      padding: 22px;
     }
 
     .model-tag {
       display: inline-block;
-      font-size: 0.78rem;
+      font-size: 0.8rem;
       font-weight: 700;
       color: var(--red);
       text-transform: uppercase;
-      margin-bottom: 4px;
+      margin-bottom: 6px;
     }
 
     .card-body h3 {
-      font-size: 1.25rem;
+      font-size: 1.32rem;
       color: var(--navy);
       margin-bottom: 8px;
     }
 
     .card-body p {
-      font-size: 0.92rem;
+      font-size: 0.95rem;
       color: var(--muted);
       margin-bottom: 14px;
     }
 
     .kit-note {
-      font-size: 0.84rem;
+      font-size: 0.86rem;
       background-color: #f8fafc;
       border-left: 3px solid var(--navy);
-      padding: 6px 10px;
+      padding: 8px 12px;
       margin-bottom: 14px;
       color: var(--text);
     }
@@ -278,12 +272,12 @@
       align-items: center;
       justify-content: space-between;
       border-top: 1px solid #e2e8f0;
-      padding-top: 12px;
+      padding-top: 14px;
       margin-top: 8px;
     }
 
     .price {
-      font-size: 1.3rem;
+      font-size: 1.35rem;
       font-weight: 800;
       color: var(--navy);
     }
@@ -292,9 +286,9 @@
       background-color: var(--red);
       color: var(--white);
       text-decoration: none;
-      padding: 8px 14px;
+      padding: 9px 15px;
       border-radius: 6px;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       font-weight: 700;
     }
 
@@ -311,7 +305,7 @@
     }
 
     .contact-grid {
-      max-width: 1100px;
+      max-width: 1200px;
       margin: 0 auto;
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -396,7 +390,16 @@
       color: #94a3b8;
       text-align: center;
       padding: 16px 20px;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 960px) {
+      .models-grid {
+        grid-template-columns: 1fr;
+      }
+      .photo-box {
+        height: 240px;
+      }
     }
 
     @media (max-width: 600px) {
@@ -444,7 +447,7 @@
     </div>
   </section>
 
-  <!-- Motor Modelleri ve Fiyat Kartları -->
+  <!-- Motor Modelleri ve Fiyat Kartları (3 Büyük Kutu Yan Yana) -->
   <section id="modeller" class="section">
     <div class="section-header">
       <h2>Elektrikli Motor Branda Modelleri</h2>
@@ -452,84 +455,130 @@
     </div>
 
     <div class="models-grid">
-      
-      <!-- A MOTORU -->
+
+      <!-- 1. KUTU: KÜÇÜK 4 TEKER TEK -->
       <div class="model-card">
         <div>
           <div class="photo-box">
-            <img src="1795120342384.jpg" alt="A Motoru Özel Branda">
+            <img src="kucuk 4 teker tek.jpg" alt="Küçük 4 Teker Tekli Branda">
+          </div>
+          <div class="card-body">
+            <span class="model-tag">4 Tekerli Kompakt Model</span>
+            <h3>Küçük 4 Teker Özel Kabin Brandası</h3>
+            <p>Kompakt dört tekerlekli elektrikli motorlara özel kesim, rüzgar ve yağmur korumalı kabin brandası.</p>
+            <div class="kit-note">Paket İçeriği: Branda + Bağlantı Aparatları</div>
+          </div>
+        </div>
+        <div class="card-body" style="padding-top: 0;">
+          <div class="price-row">
+            <span class="price">0.000 TL</span>
+            <a class="btn-wa-small" href="https://wa.me/905431034143?text=Merhaba%2C%20K%C3%BC%C3%A7%C3%BCk%204%20Teker%20brandas%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank">WhatsApp'tan Sor</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. KUTU: 3 TEKERLİ TEK -->
+      <div class="model-card">
+        <div>
+          <div class="photo-box">
+            <img src="1795120342384.jpg" alt="3 Tekerli Özel Branda">
           </div>
           <div class="card-body">
             <span class="model-tag">3 Tekerli Model</span>
-            <h3>A Motoru Özel Kabin Brandası</h3>
-            <p>Ön cam uyumlu, fermuarlı kapı ve şeffaf görüş pencereli tam kapalı koruma brandası.</p>
+            <h3>3 Tekerli Özel Kabin Brandası</h3>
+            <p>Ön cam uyumlu, fermuarlı kapı ve şeffaf görüş pencereli soğuk/su geçirmez tam koruma brandası.</p>
             <div class="kit-note">Paket İçeriği: Branda + Bağlantı Aparatları</div>
           </div>
         </div>
         <div class="card-body" style="padding-top: 0;">
           <div class="price-row">
             <span class="price">0.000 TL</span>
-            <a class="btn-wa-small" href="https://wa.me/905431034143?text=Merhaba%2C%20A%20Motoru%20brandas%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank">WhatsApp'tan Sor</a>
+            <a class="btn-wa-small" href="https://wa.me/905431034143?text=Merhaba%2C%203%20Tekerli%20brandas%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank">WhatsApp'tan Sor</a>
           </div>
         </div>
       </div>
 
-      <!-- B MOTORU -->
+      <!-- 3. KUTU: BÜYÜK 4 TEKER TEK -->
       <div class="model-card">
         <div>
           <div class="photo-box">
-            <img src="genel 5 li demirli motor fotosu.jpg" alt="B Motoru Özel Branda">
-          </div>
-          <div class="card-body">
-            <span class="model-tag">3 Tekerli Kargo / Kabin</span>
-            <h3>B Motoru Özel Kabin Brandası</h3>
-            <p>Rüzgar kesici yan perdeler, kalın soğuk geçirmez branda ve kolay montaj sistemi.</p>
-            <div class="kit-note">Paket İçeriği: Branda + Bağlantı Aparatları</div>
-          </div>
-        </div>
-        <div class="card-body" style="padding-top: 0;">
-          <div class="price-row">
-            <span class="price">0.000 TL</span>
-            <a class="btn-wa-small" href="https://wa.me/905431034143?text=Merhaba%2C%20B%20Motoru%20brandas%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank">WhatsApp'tan Sor</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- C MOTORU -->
-      <div class="model-card">
-        <div>
-          <div class="photo-box">
-            <img src="4 teker 4 lu foto.jpg" alt="C Motoru Özel Branda">
-          </div>
-          <div class="card-body">
-            <span class="model-tag">4 Tekerli Model</span>
-            <h3>C Motoru Özel Kabin Brandası</h3>
-            <p>Dört tekerlekli elektrikli araçlara tam oturan, dört mevsim kullanıma uygun özel kesim.</p>
-            <div class="kit-note">Paket İçeriği: Branda + Bağlantı Aparatları</div>
-          </div>
-        </div>
-        <div class="card-body" style="padding-top: 0;">
-          <div class="price-row">
-            <span class="price">0.000 TL</span>
-            <a class="btn-wa-small" href="https://wa.me/905431034143?text=Merhaba%2C%20C%20Motoru%20brandas%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank">WhatsApp'tan Sor</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- D MOTORU -->
-      <div class="model-card">
-        <div>
-          <div class="photo-box">
-            <img src="kucuk 4 teker 4 lu foto.jpg" alt="D Motoru Özel Branda">
+            <img src="4 teker buyuk tek.jpg" alt="Büyük 4 Teker Tekli Branda">
           </div>
           <div class="card-body">
             <span class="model-tag">4 Tekerli Geniş Kabin</span>
-            <h3>D Motoru Özel Kabin Brandası</h3>
-            <p>Geniş kabin ölçülerine özel üretim, su sızdırmaz dikiş ve rüzgara dayanıklı yapı.</p>
+            <h3>Büyük 4 Teker Özel Kabin Brandası</h3>
+            <p>Geniş dört tekerlekli kabin ölçülerine birebir kalıp, dayanıklı kumaş ve kolay montaj seti.</p>
             <div class="kit-note">Paket İçeriği: Branda + Bağlantı Aparatları</div>
           </div>
         </div>
         <div class="card-body" style="padding-top: 0;">
           <div class="price-row">
             <span class="price">0.000 TL</span>
-            <a class="btn-wa-small" href="
+            <a class="btn-wa-small" href="https://wa.me/905431034143?text=Merhaba%2C%20B%C3%BCy%C3%BCk%204%20Teker%20brandas%C4%B1%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank">WhatsApp'tan Sor</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- İletişim ve E-Postaya Yönlendiren Geri Bildirim Bölümü -->
+  <section id="iletisim" class="contact-section">
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <h2>İletişim Bilgileri</h2>
+        <p>
+          Motor modelinize uygun branda önizlemesi, kargo gönderimi veya montaj seti hakkında 
+          bilgi almak için doğrudan WhatsApp veya e-posta üzerinden ulaşabilirsiniz.
+        </p>
+
+        <div class="contact-item">
+          <strong>WHATSAPP SİPARİŞ & BİLGİ HATTI</strong>
+          <a href="https://wa.me/905431034143" target="_blank">0543 103 41 43 (+90 543 103 41 43)</a>
+        </div>
+
+        <div class="contact-item">
+          <strong>E-POSTA ADRESİMİZ</strong>
+          <a href="mailto:info@sozerbranda.com.tr">info@sozerbranda.com.tr</a>
+        </div>
+      </div>
+
+      <div id="geribildirim" class="feedback-box">
+        <h2>Geri Bildirim ve Model Talebi</h2>
+        <form onsubmit="sendMail(event)">
+          <label for="senderName">Adınız Soyadınız</label>
+          <input type="text" id="senderName" placeholder="Örn: Mehmet Yıldız" required>
+
+          <label for="motorModel">Motor Marka / Modeliniz</label>
+          <input type="text" id="motorModel" placeholder="Örn: Volta / Kral 3 Tekerli" required>
+
+          <label for="messageText">Mesajınız / Geri Bildiriminiz</label>
+          <textarea id="messageText" rows="3" placeholder="Sorunuzu veya talebinizi yazınız..." required></textarea>
+
+          <button type="submit">E-Posta ile Gönder</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Sözer Branda — Üç ve Dört Tekerli Elektrikli Motor Brandaları. Tüm hakları saklıdır.
+  </footer>
+
+  <script>
+    function sendMail(e) {
+      e.preventDefault();
+      var name = document.getElementById('senderName').value;
+      var model = document.getElementById('motorModel').value;
+      var msg = document.getElementById('messageText').value;
+      var email = "info@sozerbranda.com.tr";
+      var subject = encodeURIComponent("Sözer Branda İletişim / Model Talebi: " + model);
+      var body = encodeURIComponent("Ad Soyad: " + name + "\nMotor Modeli: " + model + "\n\nMesaj:\n" + msg);
+      window.location.href = "mailto:" + email + "?subject=" + subject + "&body=" + body;
+    }
+  </script>
+
+</body>
+</html>
